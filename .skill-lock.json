@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "skills": {
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "skillFolderHash": "b86e3967846abb5beeeb874410d8f2ebf6a3f5e1",
+      "installedAt": "2026-01-26T03:36:40.038Z",
+      "updatedAt": "2026-01-26T03:36:40.038Z"
+    },
+    "notion-sdk": {
+      "source": "terrylica/cc-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/terrylica/cc-skills.git",
+      "skillPath": "plugins/notion-api/skills/notion-sdk/SKILL.md",
+      "skillFolderHash": "3209f7445d97e3b3d2f184e730bba579910d5e66",
+      "installedAt": "2026-01-26T03:44:50.739Z",
+      "updatedAt": "2026-01-26T03:44:50.739Z"
+    }
+  }
+}
