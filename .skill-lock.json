@@ -18,6 +18,14 @@
       "skillFolderHash": "3209f7445d97e3b3d2f184e730bba579910d5e66",
       "installedAt": "2026-01-26T03:44:50.739Z",
       "updatedAt": "2026-01-26T03:44:50.739Z"
+    },
+    "notion-ole-skill": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": "notion-ole-skill.skill",
+      "skillFolderHash": "local",
+      "installedAt": "2026-01-26T12:00:00.000Z",
+      "updatedAt": "2026-01-26T12:00:00.000Z"
     }
   }
 }
